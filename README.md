@@ -12,7 +12,7 @@ PlatformIO custom development platform for the **Zilog eZ80** family, using:
 
 ```ini
 [env:ez80l92]
-platform = symlink:///home/beattidp/Documents/antigravity/eZ80-PlatformIO/platform-zilog_ez80
+platform = symlink:///home/<username>/Documents/antigravity/eZ80-PlatformIO/platform-zilog_ez80
 board = ez80l92_dev
 board_build.crt0 = false
 ```
@@ -21,7 +21,7 @@ board_build.crt0 = false
 
 ```ini
 [env:ez80l92]
-platform = symlink:///home/beattidp/Documents/antigravity/eZ80-PlatformIO/platform-zilog_ez80
+platform = symlink:///home/<username>/Documents/antigravity/eZ80-PlatformIO/platform-zilog_ez80
 board = ez80l92_dev
 ```
 
