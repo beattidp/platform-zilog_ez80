@@ -1,0 +1,12 @@
+{
+  "name": "zilog_ez80",
+  "title": "Zilog eZ80",
+  "description": "PlatformIO development platform for the Zilog eZ80 family using ez80-elf-gcc/binutils and Zilog USB Smart Cable (zilog-smartcable).",
+  "homepage": "https://github.com/beattidp/platform-zilog_ez80",
+  "license": "MIT",
+  "engines": {
+    "platformio": "^6"
+  },
+  "version": "0.1.0",
+  "packages": {}
+}

@@ -1,0 +1,23 @@
+{
+  "build": {
+    "mcu": "ez80f91",
+    "f_cpu": "50000000L",
+    "ldscript": "ez80f91_sram.ld",
+    "mode": "adl"
+  },
+  "debug": {
+    "default_tool": "smartcable"
+  },
+  "name": "Zilog eZ80F91 Development Board (SRAM)",
+  "upload": {
+    "maximum_ram_size": 8192,
+    "maximum_size": 262144,
+    "protocol": "smartcable",
+    "protocols": [
+      "smartcable",
+      "custom"
+    ]
+  },
+  "url": "https://www.zilog.com",
+  "vendor": "Zilog"
+}
