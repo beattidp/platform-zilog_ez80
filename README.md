@@ -1,10 +1,10 @@
 # platform-zilog_ez80
 
 PlatformIO custom development platform for the **Zilog eZ80** family, using:
-- `ez80-elf-as` / `ez80-elf-ld` / `ez80-elf-objcopy` / `ez80-elf-gcc` (from `eZ80-binutils` and `gcc-ez80`, expected on `PATH` or `~/.local/bin`)
-- `zilog-smartcable` (`zilog-tools`) for ZDI upload and GDB RSP debugging
+- `ez80-elf-as` / `ez80-elf-ld` / `ez80-elf-objcopy` / `ez80-elf-gcc` (from [binutils-ez80](https://github.com/beattidp/binutils-ez80) and [gcc-ez80](https://github.com/beattidp/gcc-ez80), expected on `PATH` or `~/.local/bin`)
+- [zilog-smartcable](https://github.com/beattidp/zilog-smartcable) (`zilog-tools`) for ZDI upload and GDB RSP debugging
 
-> **Note on C compiler maturity:** `gcc-ez80` is under active development and does not yet include `libgcc`/`libc`. Pure-assembly projects (`src/*.s` with `board_build.crt0 = false`) are the primary path for functional eZ80L92 binaries today.
+> **Note on C compiler maturity:** [gcc-ez80](https://github.com/beattidp/gcc-ez80) is under active development and does not yet include `libgcc`/`libc`. Pure-assembly projects (`src/*.s` with `board_build.crt0 = false`) are the primary path for functional eZ80L92 binaries today.
 
 ## Quick Start (`platformio.ini`)
 
